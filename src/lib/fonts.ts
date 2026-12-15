@@ -1,17 +1,17 @@
-import { Brawler, Geist } from "next/font/google";
-import { Montserrat } from "next/font/google";
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
-const geistSans = Geist({
+
+const montserrat = {
+  className: "",
+  variable: "--font-montserrat",
+};
+
+const geistSans = {
+  className: "",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+};
 
-const brawler = Brawler({
-    subsets:["latin"],
-    weight:["400", '700']
-})
+const brawler = {
+  className: "",
+  variable: "--font-brawler",
+};
 
-export {brawler, geistSans, montserrat}
+export { brawler, geistSans, montserrat };
