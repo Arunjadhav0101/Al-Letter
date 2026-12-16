@@ -1,0 +1,15 @@
+node_modules
+.next
+.git
+.gitignore
+.env
+.env.*
+!.env.sample
+terraform
+k8s
+Jenkinsfile
+DEVOPS_README.md
+README.md
+setup.sh
+config
+*.md
