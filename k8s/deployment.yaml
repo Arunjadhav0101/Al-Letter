@@ -20,12 +20,9 @@ spec:
         image: arunjadhav16/templatz:latest
         ports:
         - containerPort: 3000
-<<<<<<< HEAD
         envFrom:
         - secretRef:
             name: templatz-secrets
-=======
->>>>>>> 5539003257447f74bcd47393a012759f1dc95fad
         resources:
           requests:
             cpu: 100m

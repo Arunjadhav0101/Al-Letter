@@ -39,7 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-<<<<<<< HEAD
 
 # terraform & kubeconfig
 terraform/.terraform/
@@ -47,5 +46,3 @@ terraform/*.tfstate
 terraform/*.tfstate.*
 terraform/tfplan
 config
-=======
->>>>>>> 5539003257447f74bcd47393a012759f1dc95fad
