@@ -24,7 +24,10 @@ metadata:
     # This annotation tells ExternalDNS to create the Route53 record:
     external-dns.alpha.kubernetes.io/hostname: arun.run.place
 spec:
+<<<<<<< HEAD
   ingressClassName: nginx
+=======
+>>>>>>> 5539003257447f74bcd47393a012759f1dc95fad
   tls:
   - hosts:
     - arun.run.place

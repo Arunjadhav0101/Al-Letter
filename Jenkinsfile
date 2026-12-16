@@ -90,4 +90,8 @@ pipeline {
             echo 'Pipeline Failed'
         }
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 5539003257447f74bcd47393a012759f1dc95fad
